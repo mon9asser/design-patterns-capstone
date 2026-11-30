@@ -1,0 +1,26 @@
+{
+  "name": "design-patterns-capstone",
+  "version": "1.0.0",
+  "description": "All 23 GoF design patterns implemented with real-world examples, plus a capstone project that combines them into one working system.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mon9asser/design-patterns-capstone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mon9asser/design-patterns-capstone/issues"
+  },
+  "homepage": "https://github.com/mon9asser/design-patterns-capstone#readme",
+  "dependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
